@@ -125,6 +125,30 @@
       <option value="no">No</option>
     </select>
 
+    <!-- ================= Trabajo ================= -->
+    <label>¿La zona inundada es tu lugar de trabajo?</label>
+    <select id="trabajo" required>
+      <option value="">Selecciona</option>
+      <option value="si">Sí</option>
+      <option value="no">No</option>
+    </select>
+
+    <!-- ================= eudcacion ================= -->
+    <label>¿La zona inundada es tu lugar de estudios?</label>
+    <select id="estudios" required>
+      <option value="">Selecciona</option>
+      <option value="si">Sí</option>
+      <option value="no">No</option>
+    </select>
+
+    <!-- ================= casa ================= -->
+    <label>¿La zona inundada es tu lugar de residencia?</label>
+    <select id="casa" required>
+      <option value="">Selecciona</option>
+      <option value="si">Sí</option>
+      <option value="no">No</option>
+    </select>
+
     <!-- ================= COMUNA ================= -->
     <label>Selecciona tu comuna</label>
     <select id="comuna" required>
@@ -158,6 +182,10 @@
     <!-- ================= BOTÓN ================= -->
     <button class="btn" type="submit">Enviar encuesta</button>
 
+    <!-- ================= BOTÓN ================= -->
+    <center><a href="index.html" style="text-align: center; text-decoration: none; margin-top: 20px; color: #ffffff;">Volver al inicio</a>
+    </center>
+
   </form>
 
   <div class="mensaje" id="mensaje"></div>
@@ -172,6 +200,9 @@ document.getElementById("formEncuesta").addEventListener("submit", function(e) {
   const comuna = document.getElementById("comuna").value;
   const inundada = document.getElementById("inundada").value;
   const danificado = document.getElementById("danificado").value;
+  const trabajo = document.getElementById("trabajo").value;
+  const estudios = document.getElementById("estudios").value;
+  const casa = document.getElementById("casa").value;
 
   // OBTENER DATA EXISTENTE
   let encuestas = JSON.parse(localStorage.getItem("encuestas")) || [];
